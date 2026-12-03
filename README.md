@@ -26,9 +26,7 @@ directly from the people who produce, instead of from large retail chains
 - **Available in 6 languages**: English, Italian, German, Spanish, French
   and Russian, following the phone's language.
 
-You can browse the map and suggest businesses without an account. An account
-(email and password) is needed only to publish your own activity and to use
-messages; you can delete it at any time from your profile.
+You can browse the map and suggest businesses without an account. 
 
 ## Requirements
 
@@ -45,8 +43,7 @@ messages; you can delete it at any time from your profile.
    `https://github.com/draglag/releases` as the source and `stopgdo` as the
    release filter, since the repository hosts more than one app.
 
-If you already have an older version installed, the new APK installs over it
-and keeps your login.
+If you already have an older version installed, the new APK installs over it.
 
 ## Permissions
 
